@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cricket Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>cricket game</h1>
+  <button onclick="
+  const user='Bat';
+  let random=Math.random()*3;
+  let comp;
+  if(random>0 && random<=1){
+     comp='Bat';
+     console.log(comp);
+  }else if(random>1 && random<=2){
+      comp='Ball';
+      console.log(comp);
+  }else{
+      comp='Stump';
+      console.log(comp);
+  }
+  if(comp==='Bat'){
+      console.log('Draw');
+  }else if(comp==='Ball'){
+      console.log('You Win');
+  }else{
+      console.log('You Lose'); 
+  }
+  alert()
+  ">Bat</button>
+  <button onclick="
+  console.log('Ball Clicked');
+  let ran=Math.random()*3;
+  let comp2;
+  if(ran>0 && ran<=1){
+     comp2='Bat';
+     console.log(comp2);
+  }else if(ran>1 && ran<=2){
+      comp2='Ball';
+      console.log(comp2);
+  }else{
+      comp2='Stump';
+      console.log(comp2);
+  }
+  if(comp2==='Bat'){
+      console.log('You Lose');
+  }else if(comp2==='Ball'){
+      console.log('Draw');
+  }else{
+      console.log('You Win'); 
+  }">Ball</button>
+  <button onclick="
+  console.log('Stump Clicked');
+  let ran2=Math.random()*3;
+  let comp3;
+  if(ran2>0 && ran2<=1){
+     comp3='Bat';
+     console.log(comp3);
+  }else if(ran2>1 && ran2<=2){
+      comp3='Ball';
+      console.log(comp3);
+  }else{
+      comp3='Stump';
+      console.log(comp3);
+  }
+  if(comp3==='Bat'){
+      console.log('You Win');
+  }else if(comp3==='Ball'){
+      console.log('You Lose');
+  }else{
+      console.log('Draw'); 
+  }
+  ">Stump</button>
+  <script src="script.js"></script>
+</body>
+</html>
