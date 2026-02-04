@@ -14,65 +14,75 @@
   let comp;
   if(random>0 && random<=1){
      comp='Bat';
-     console.log(comp);
+     //console.log(comp);
   }else if(random>1 && random<=2){
       comp='Ball';
-      console.log(comp);
+      //console.log(comp);
   }else{
       comp='Stump';
-      console.log(comp);
+      //console.log(comp);
   }
+  const compmsg=`Computer chose: ${comp}`;
+  let result;
   if(comp==='Bat'){
-      console.log('Draw');
+      result='Draw';
   }else if(comp==='Ball'){
-      console.log('You Win');
+      result='You Win';
   }else{
-      console.log('You Lose'); 
+      result='You Lose'; 
   }
-  alert()
+  alert(`${compmsg}\n${result}`);
   ">Bat</button>
   <button onclick="
-  console.log('Ball Clicked');
+  const user2='Ball';
   let ran=Math.random()*3;
   let comp2;
   if(ran>0 && ran<=1){
      comp2='Bat';
-     console.log(comp2);
+     //console.log(comp2);
   }else if(ran>1 && ran<=2){
       comp2='Ball';
-      console.log(comp2);
+      //console.log(comp2);
   }else{
       comp2='Stump';
-      console.log(comp2);
+      //console.log(comp2);
   }
+  const comp2msg=`Computer chose: ${comp2}`;
+  let result2;
   if(comp2==='Bat'){
-      console.log('You Lose');
+      result2='You Lose';
   }else if(comp2==='Ball'){
-      console.log('Draw');
+        result2='Draw';
   }else{
-      console.log('You Win'); 
-  }">Ball</button>
+        result2='You Win'; 
+  }
+  alert(`${comp2msg}\n${result2}`);
+  ">Ball</button>
   <button onclick="
-  console.log('Stump Clicked');
+  const user3='Stump';
   let ran2=Math.random()*3;
   let comp3;
+
   if(ran2>0 && ran2<=1){
      comp3='Bat';
-     console.log(comp3);
+     //console.log(comp3);
   }else if(ran2>1 && ran2<=2){
       comp3='Ball';
-      console.log(comp3);
+      //console.log(comp3);
   }else{
       comp3='Stump';
-      console.log(comp3);
+      //console.log(comp3);
   }
+  const comp3msg=`Computer chose: ${comp3}`;
+  let result3;
   if(comp3==='Bat'){
-      console.log('You Win');
+      result3='You Win';
   }else if(comp3==='Ball'){
-      console.log('You Lose');
+      result3='You Lose';
   }else{
-      console.log('Draw'); 
+      result3='Draw'; 
   }
+  alert(`${comp3msg}\n${result3}`);
   ">Stump</button>
   <script src="script.js"></script>
 </body>
